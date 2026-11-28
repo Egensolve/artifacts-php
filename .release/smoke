@@ -1,0 +1,29 @@
+<?php
+
+declare(strict_types=1);
+
+require __DIR__ . '/vendor/autoload.php';
+
+use Egensolve\Realtime\Contracts\Artifacts\ArtifactsClient;
+use Egensolve\Realtime\Contracts\Http\Transport;
+use Egensolve\Realtime\Contracts\Http\TransportResponse;
+
+$id = '01K3K7QH0F8W2Y7X4M6N9P1R3T';
+$transport = new class ($id) implements Transport {
+    public function __construct(private string $id)
+    {
+    }
+
+    public function send(string $method, string $url, array $headers, ?string $body, int $timeoutSeconds, int $maxResponseBytes): TransportResponse
+    {
+        if ($method !== 'GET' || parse_url($url, PHP_URL_PATH) !== '/api/v1/artifacts/' . $this->id) {
+            throw new RuntimeException('Unexpected Storage API request.');
+        }
+        return new TransportResponse(200, [], '{"state":"ready"}');
+    }
+};
+
+$client = new ArtifactsClient('https://storage.example', str_repeat('x', 32), $transport);
+if ($client->artifact($id)->data['state'] !== 'ready') {
+    throw new RuntimeException('Installed Storage client failed.');
+}

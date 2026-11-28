@@ -1,0 +1,16 @@
+{
+  "name": "egensolve/artifacts",
+  "version": "0.2.0",
+  "description": "Egensolve Artifact Storage client for PHP",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.4",
+    "egensolve/cloud-sdk-http": "0.2.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Egensolve\\Realtime\\Contracts\\Artifacts\\": "src/Artifacts/"
+    }
+  }
+}
