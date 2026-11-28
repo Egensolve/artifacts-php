@@ -3,22 +3,19 @@
   "package": "artifacts-php",
   "ecosystem": "composer",
   "name": "egensolve/artifacts",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "repository": "Egensolve/artifacts-php",
   "environment": "release-artifacts-php",
-  "tag": "v0.2.0",
-  "archiveSha256": "35042113f33090bb5056e21913edd4610410bdc1ee2846740a63d7af0123813c",
-  "composerRequirements": {
-    "egensolve/cloud-sdk-http": "0.2.0"
-  },
+  "tag": "v0.2.1",
+  "archiveSha256": "9efdecb64af3c30ae0711f5b9e3305dbd831039039f421f7afdb70a9a7a03191",
   "files": {
-    "CHANGELOG.md": "639b4091ac9715970851e7c0d3c1d41b596dd334cea78469620eb3ec2b81e13b",
+    "CHANGELOG.md": "b7312842b974124b9dea083d853265e874b0cb8fa80d3c74adcf9ff358e21c6b",
     "LICENSE": "0c71513f36e15a58a21b69f6596b92a70ac05ff2c61e4d7d3ad41e78c2a25912",
     "README.md": "12700c45915e84159035184632d647ee7b8f2ef97cffe403d41bf919f6357030",
-    "composer.json": "a6556205f95d1adbb995747d898c4a8eb4b08a149cc7df0a20ee57ce4d106939",
+    "composer.json": "2331d29d788f869a056fcdd7d2ecdf31a1e502de6b8ec52f1c28040eed3610f9",
     "src/Artifacts/ArtifactsClient.php": "0c71cb85a66567fe01fabce5e48c3ce49d2ba6eda3c377d4f397489403fa8356"
   },
-  "promoterSha256": "e7d22cb285a45204cc82909235d9ed125476b554f2b632879f26679f8affc2bf",
+  "promoterSha256": "69f5a42996066b45a07894b25fa80ab1b975bdeb60807e8d513641f77ca4a59a",
   "smokeSha256": "7dc9757ca8dd863c66f80ca4002cd7c205f4fe09f0f6bfea2e4766195f911e47",
   "workflowSha256": "d1cf09ebe062abfcc8af1d2e6869a91154c061eb557fd125d6a2add378004bbf"
 }
